@@ -7,11 +7,6 @@ Versioned agreement templates and tamper-evident sign-offs for a fictional commu
 
 ![The template builder with its live preview](docs/screenshots/builder.png)
 
-> **About this screenshot.** It shows the seeded demo data. To take it again after a
-> design change: run `npm run demo`, open <http://localhost:4000>, choose "Continue
-> as editor", open **Templates → Wood shop safety agreement**, set the browser window
-> to 1280 × 800, and save the visible page as `docs/screenshots/builder.png`.
-
 Signoff Ledger is a portfolio demo, not a product. Everything in it is fictional: the
 makerspaces, the people and the agreements.
 
@@ -131,6 +126,13 @@ Stated plainly, so nothing here is mistaken for more than it is:
 ## Author
 
 Nawfal Imran · [GitHub](https://github.com/Nawfaldev19) · [LinkedIn](https://www.linkedin.com/in/nawfal-imran-886b13218)
+
+<details>
+<summary>Recapturing the screenshot</summary>
+
+The screenshot shows the seeded demo data. Run `npm run demo`, open <http://localhost:4000>, choose "Continue as editor", open **Templates → Wood shop safety agreement**, set the browser window to 1280 × 800, and save the visible page as `docs/screenshots/builder.png`.
+
+</details>
 
 ## License
 
